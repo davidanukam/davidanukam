@@ -14,7 +14,7 @@
 <div align="center">
    
 <p align="center">
-   CS + SWE @ <strong>UWO</strong> | Backend + Simulation Engineer | AI/ML Enthusiast
+   CS + SWE @ <strong>UWO</strong> | Backend + DevOps Engineer | AI/ML Enthusiast
 </p>
 
 ---
